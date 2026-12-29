@@ -1,0 +1,10 @@
+{
+  "stryker-config": {
+    "solution": "ProConReconnect.sln",
+    "configuration": "Release",
+    "reporters": ["progress", "cleartext", "html", "json"],
+    "thresholds": { "high": 100, "low": 100, "break": 100 },
+    "coverage-analysis": "perTest",
+    "concurrency": 4
+  }
+}
